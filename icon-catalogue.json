@@ -134,6 +134,11 @@
         "format": "png"
       },
       {
+        "name": "Android Studio",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Android%20Studio.png",
+        "format": "png"
+      },
+      {
         "name": "Antigravity",
         "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Antigravity.png",
         "format": "png"
@@ -176,6 +181,11 @@
       {
         "name": "Blender",
         "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Blender.png",
+        "format": "png"
+      },
+      {
+        "name": "Bluesky",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Bluesky.png",
         "format": "png"
       },
       {
@@ -229,6 +239,11 @@
         "format": "png"
       },
       {
+        "name": "Discord",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Discord.png",
+        "format": "png"
+      },
+      {
         "name": "Dropbox",
         "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Dropbox.png",
         "format": "png"
@@ -241,6 +256,11 @@
       {
         "name": "Edge",
         "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Edge.png",
+        "format": "png"
+      },
+      {
+        "name": "Ente Photos",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Ente%20Photos.png",
         "format": "png"
       },
       {
@@ -281,6 +301,11 @@
       {
         "name": "Github",
         "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Github.png",
+        "format": "png"
+      },
+      {
+        "name": "GitKraken",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/GitKraken.png",
         "format": "png"
       },
       {
@@ -344,6 +369,11 @@
         "format": "png"
       },
       {
+        "name": "Mega",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Mega.png",
+        "format": "png"
+      },
+      {
         "name": "Meta AI",
         "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Meta%20AI.png",
         "format": "png"
@@ -351,6 +381,36 @@
       {
         "name": "Meta Mask",
         "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Meta%20Mask.png",
+        "format": "png"
+      },
+      {
+        "name": "Microsoft OneDrive",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Microsoft%20OneDrive.png",
+        "format": "png"
+      },
+      {
+        "name": "Microsoft PowerPoint",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Microsoft%20PowerPoint.png",
+        "format": "png"
+      },
+      {
+        "name": "Microsoft Teams",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Microsoft%20Teams.png",
+        "format": "png"
+      },
+      {
+        "name": "Microsoft Word",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Microsoft%20Word.png",
+        "format": "png"
+      },
+      {
+        "name": "Mullvad VPN",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Mullvad%20VPN.png",
+        "format": "png"
+      },
+      {
+        "name": "Muse",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Muse.png",
         "format": "png"
       },
       {
@@ -434,6 +494,11 @@
         "format": "png"
       },
       {
+        "name": "Riot",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Riot.png",
+        "format": "png"
+      },
+      {
         "name": "Roblox",
         "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Roblox.png",
         "format": "png"
@@ -484,6 +549,11 @@
         "format": "png"
       },
       {
+        "name": "Viber",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Viber.png",
+        "format": "png"
+      },
+      {
         "name": "VoiceMemos",
         "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/VoiceMemos.png",
         "format": "png"
@@ -509,8 +579,18 @@
         "format": "png"
       },
       {
+        "name": "Zed",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Zed.png",
+        "format": "png"
+      },
+      {
         "name": "Zen",
         "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Zen.png",
+        "format": "png"
+      },
+      {
+        "name": "Zoom",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Zoom.png",
         "format": "png"
       }
     ]
