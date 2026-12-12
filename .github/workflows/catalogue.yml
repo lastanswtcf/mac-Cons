@@ -1,0 +1,46 @@
+name: Update icon catalogue
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "assets/**"
+      - "scripts/generate-catalogue.mjs"
+      - ".github/workflows/catalogue.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: icon-catalogue
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Generate catalogue
+        run: node scripts/generate-catalogue.mjs
+
+      - name: Save catalogue
+        run: |
+          git add -- icon-catalogue.json
+
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update icon catalogue"
+          git pull --rebase origin main
+          git push origin HEAD:main
