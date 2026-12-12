@@ -2,6 +2,11 @@
   "categories": {
     "Apple": [
       {
+        "name": "Apple Books",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Apple%20Books.png",
+        "format": "png"
+      },
+      {
         "name": "Apple Calendar",
         "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Apple%20Calendar.png",
         "format": "png"
@@ -27,6 +32,11 @@
         "format": "png"
       },
       {
+        "name": "Apple House",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Apple%20House.png",
+        "format": "png"
+      },
+      {
         "name": "Apple Icloud",
         "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Apple%20Icloud.png",
         "format": "png"
@@ -44,6 +54,16 @@
       {
         "name": "Apple Mail",
         "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Apple%20Mail.png",
+        "format": "png"
+      },
+      {
+        "name": "Apple Maps",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Apple%20Maps.png",
+        "format": "png"
+      },
+      {
+        "name": "Apple Music",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Apple%20Music.png",
         "format": "png"
       },
       {
@@ -141,26 +161,6 @@
       {
         "name": "Antigravity",
         "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Antigravity.png",
-        "format": "png"
-      },
-      {
-        "name": "AppleBooks",
-        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/AppleBooks.png",
-        "format": "png"
-      },
-      {
-        "name": "AppleHouse",
-        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/AppleHouse.png",
-        "format": "png"
-      },
-      {
-        "name": "AppleMaps",
-        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/AppleMaps.png",
-        "format": "png"
-      },
-      {
-        "name": "AppleMusic2026",
-        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/AppleMusic2026.png",
         "format": "png"
       },
       {
