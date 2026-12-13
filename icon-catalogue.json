@@ -194,6 +194,11 @@
         "format": "png"
       },
       {
+        "name": "Bruno",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Bruno.png",
+        "format": "png"
+      },
+      {
         "name": "Canva",
         "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Canva.png",
         "format": "png"
@@ -231,6 +236,11 @@
       {
         "name": "Copilot Microsoft",
         "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Copilot%20Microsoft.png",
+        "format": "png"
+      },
+      {
+        "name": "Cursor",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Cursor.png",
         "format": "png"
       },
       {
@@ -299,6 +309,11 @@
         "format": "png"
       },
       {
+        "name": "Ghostty",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Ghostty.png",
+        "format": "png"
+      },
+      {
         "name": "Github",
         "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Github.png",
         "format": "png"
@@ -359,6 +374,11 @@
         "format": "png"
       },
       {
+        "name": "LibreWolf",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/LibreWolf.png",
+        "format": "png"
+      },
+      {
         "name": "LinkedIn",
         "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/LinkedIn.png",
         "format": "png"
@@ -381,6 +401,16 @@
       {
         "name": "Meta Mask",
         "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Meta%20Mask.png",
+        "format": "png"
+      },
+      {
+        "name": "Microsoft Authenticator",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Microsoft%20Authenticator.png",
+        "format": "png"
+      },
+      {
+        "name": "Microsoft Clipchamp",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Microsoft%20Clipchamp.png",
         "format": "png"
       },
       {
@@ -419,8 +449,23 @@
         "format": "png"
       },
       {
+        "name": "Notion",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Notion.png",
+        "format": "png"
+      },
+      {
         "name": "OBS",
         "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/OBS.png",
+        "format": "png"
+      },
+      {
+        "name": "Obsidian",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Obsidian.png",
+        "format": "png"
+      },
+      {
+        "name": "Ollama",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Ollama.png",
         "format": "png"
       },
       {
@@ -469,8 +514,23 @@
         "format": "png"
       },
       {
+        "name": "Postman",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Postman.png",
+        "format": "png"
+      },
+      {
         "name": "Premiere Pro",
         "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Premiere%20Pro.png",
+        "format": "png"
+      },
+      {
+        "name": "Proton Authenticator",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Proton%20Authenticator.png",
+        "format": "png"
+      },
+      {
+        "name": "Proton VPN",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Proton%20VPN.png",
         "format": "png"
       },
       {
@@ -484,6 +544,11 @@
         "format": "png"
       },
       {
+        "name": "Raycast",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Raycast.png",
+        "format": "png"
+      },
+      {
         "name": "Reddit",
         "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Reddit.png",
         "format": "png"
@@ -491,6 +556,11 @@
       {
         "name": "Replit",
         "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Replit.png",
+        "format": "png"
+      },
+      {
+        "name": "Revolut",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Revolut.png",
         "format": "png"
       },
       {
@@ -519,6 +589,11 @@
         "format": "png"
       },
       {
+        "name": "Slack",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Slack.png",
+        "format": "png"
+      },
+      {
         "name": "Soundcloud",
         "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Soundcloud.png",
         "format": "png"
@@ -526,6 +601,11 @@
       {
         "name": "Speed Test Ookla",
         "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Speed%20Test%20Ookla.png",
+        "format": "png"
+      },
+      {
+        "name": "Spotify",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Spotify.png",
         "format": "png"
       },
       {
@@ -554,8 +634,33 @@
         "format": "png"
       },
       {
+        "name": "Visual Studio",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Visual%20Studio.png",
+        "format": "png"
+      },
+      {
+        "name": "Visual Studio Code",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Visual%20Studio%20Code.png",
+        "format": "png"
+      },
+      {
+        "name": "Visual Studio Code Insiders",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Visual%20Studio%20Code%20Insiders.png",
+        "format": "png"
+      },
+      {
+        "name": "VLC",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/VLC.png",
+        "format": "png"
+      },
+      {
         "name": "VoiceMemos",
         "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/VoiceMemos.png",
+        "format": "png"
+      },
+      {
+        "name": "Voicemod",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Voicemod.png",
         "format": "png"
       },
       {
@@ -574,8 +679,23 @@
         "format": "png"
       },
       {
+        "name": "Xbox",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Xbox.png",
+        "format": "png"
+      },
+      {
         "name": "Yahoo",
         "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Yahoo.png",
+        "format": "png"
+      },
+      {
+        "name": "YouTube",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/YouTube.png",
+        "format": "png"
+      },
+      {
+        "name": "YouTube Music",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/YouTube%20Music.png",
         "format": "png"
       },
       {
