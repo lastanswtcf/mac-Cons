@@ -2,6 +2,26 @@
   "categories": {
     "Apple": [
       {
+        "name": "Apple AirPort Utility",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Apple%20AirPort%20Utility.png",
+        "format": "png"
+      },
+      {
+        "name": "Apple App Store",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Apple%20App%20Store.png",
+        "format": "png"
+      },
+      {
+        "name": "Apple Arcade",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Apple%20Arcade.png",
+        "format": "png"
+      },
+      {
+        "name": "Apple Automator",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Apple%20Automator.png",
+        "format": "png"
+      },
+      {
         "name": "Apple Books",
         "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Apple%20Books.png",
         "format": "png"
@@ -12,8 +32,23 @@
         "format": "png"
       },
       {
+        "name": "Apple Camera",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Apple%20Camera.png",
+        "format": "png"
+      },
+      {
+        "name": "Apple Compass",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Apple%20Compass.png",
+        "format": "png"
+      },
+      {
         "name": "Apple Facetime",
         "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Apple%20Facetime.png",
+        "format": "png"
+      },
+      {
+        "name": "Apple Feedback",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Apple%20Feedback.png",
         "format": "png"
       },
       {
@@ -39,6 +74,16 @@
       {
         "name": "Apple Icloud",
         "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Apple%20Icloud.png",
+        "format": "png"
+      },
+      {
+        "name": "Apple Intelligence",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Apple%20Intelligence.png",
+        "format": "png"
+      },
+      {
+        "name": "Apple iPhone Mirroring",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Apple%20iPhone%20Mirroring.png",
         "format": "png"
       },
       {
@@ -87,6 +132,11 @@
         "format": "png"
       },
       {
+        "name": "Apple Podcasts",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Apple%20Podcasts.png",
+        "format": "png"
+      },
+      {
         "name": "Apple QuickTime",
         "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Apple%20QuickTime.png",
         "format": "png"
@@ -99,6 +149,11 @@
       {
         "name": "Apple Safari",
         "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Apple%20Safari.png",
+        "format": "png"
+      },
+      {
+        "name": "Apple Settings",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Apple%20Settings.png",
         "format": "png"
       },
       {
@@ -117,8 +172,18 @@
         "format": "png"
       },
       {
+        "name": "Apple Sleep",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Apple%20Sleep.png",
+        "format": "png"
+      },
+      {
         "name": "Apple Stickies",
         "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Apple%20Stickies.png",
+        "format": "png"
+      },
+      {
+        "name": "Apple Translate",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Apple%20Translate.png",
         "format": "png"
       },
       {
@@ -134,6 +199,16 @@
       {
         "name": "Apple Wallet",
         "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Apple%20Wallet.png",
+        "format": "png"
+      },
+      {
+        "name": "Apple Watch",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Apple%20Watch.png",
+        "format": "png"
+      },
+      {
+        "name": "Apple Weather",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Apple%20Weather.png",
         "format": "png"
       }
     ],
@@ -581,6 +656,11 @@
       {
         "name": "ShareX",
         "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/ShareX.png",
+        "format": "png"
+      },
+      {
+        "name": "Shazam",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/mac-Cons/main/assets/Shazam.png",
         "format": "png"
       },
       {
